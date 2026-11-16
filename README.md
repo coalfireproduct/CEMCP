@@ -48,7 +48,7 @@ If your tool reads a JSON configuration file, add an entry like this one:
 If you use Claude Code, run this command. Then type `/mcp`, select `compliance-essentials`, and choose Authenticate.
 
 ```
-claude mcp add --transport http --client-id ce-mcp compliance-essentials https://cemcp.coalfire.com/mcp
+claude mcp add --transport http --client-id ce-mcp --callback-port 8765 --scope user compliance-essentials https://cemcp.coalfire.com/mcp
 ```
 
 The exact steps differ in each tool. See your tool documentation for where to add a remote server.
