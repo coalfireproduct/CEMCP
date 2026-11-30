@@ -71,7 +71,7 @@ These are starting points, you can achieve many new compliance automatations wit
 
 - Your assistant can see only the programs and assessments that your CE account can see.
 - Any change to CE needs your approval first. Examples are attaching a file, changing tags, changing scope, and submitting evidence for review. Keep your AI tool set to ask for approval before it runs these actions.
-- Small files, about 256 KB or less, upload without issues through an assistant. Upload larger files in the CE web application directly, or use the API directly. This will be faster and more efficient in most cases.
+- File handling actions expect that your agent has a filesystem and shell available for file actions (i.e. a sandbox for handling download and upload actions). File transfers inside of the MCP calls is limited to 256kb files.  
 
 ## Get help
 
